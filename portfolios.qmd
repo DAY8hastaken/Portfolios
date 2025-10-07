@@ -1,7 +1,15 @@
 ---
-title: "portfolios"
+title: "Portfolio 1"
+format: html
 ---
 
-## Quarto
+# Portfolio 1
 
-Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+This is your first portfolio page.
+
+<div class="box">
+  <h3>Portfolio Detail</h3>
+  <p>This box is styled with normal CSS!</p>
+</div>
+
+<a href="index.html" class="button">Back to Home</a>

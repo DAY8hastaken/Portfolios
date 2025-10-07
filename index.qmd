@@ -1,15 +1,16 @@
 ---
-title: "Lesson 1: Introduction"
+title: "Portfolios"
 format: html
+
 ---
 
+# Welcome to Portfolios
 
-
-This is the first lesson of my short course.
+This is your homepage introducing your portfolio.
 
 <div class="box">
-  <h3>Lesson Highlight</h3>
+  <h3>Portfolio Highlight</h3>
   <p>This box is styled with normal CSS!</p>
 </div>
 
-<a href="index.qmd" class="button">Back to Home</a>
+<a href="portfolios.html" class="button">Go to Portfolio 1</a>
