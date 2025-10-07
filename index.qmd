@@ -1,0 +1,15 @@
+---
+title: "Lesson 1: Introduction"
+format: html
+---
+
+
+
+This is the first lesson of my short course.
+
+<div class="box">
+  <h3>Lesson Highlight</h3>
+  <p>This box is styled with normal CSS!</p>
+</div>
+
+<a href="index.qmd" class="button">Back to Home</a>

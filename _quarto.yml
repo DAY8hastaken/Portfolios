@@ -1,0 +1,13 @@
+project:
+  title: "My Short Course"
+format:
+  html:
+    css: styles.css
+
+website:
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Lesson 1"
+        href: lesson1.qmd
